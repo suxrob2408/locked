@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>Kosmos Galereya</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(ellipse at bottom, #1b2735 0%, #090a0f 100%);
+      overflow-x: hidden;
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    h1 {
+      font-size: 3em;
+      color: #00ffe1;
+      text-shadow: 0 0 15px #00ffe1;
+      text-align: center;
+      margin-top: 30px;
+    }
+    .container {
+      position: relative;
+      z-index: 2;
+      padding: 40px;
+    }
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .gallery img {
+      width: 250px;
+      height: 170px;
+      object-fit: cover;
+      border-radius: 15px;
+      border: 2px solid #00ffe1;
+      box-shadow: 0 0 20px #00ffe1;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 30px #00ffe1;
+    }
+    .stars {
+      width: 100%;
+      height: 100%;
+      background: url('https://raw.githubusercontent.com/JulianLaval/canvas-space/master/images/stars.png') repeat;
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 1;
+      animation: starsMove 200s linear infinite;
+    }
+    @keyframes starsMove {
+      from { background-position: 0 0; }
+      to { background-position: -10000px 5000px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="stars"></div>
+
+  <div class="container">
+    <h1>🌌 Kosmik Galereya</h1>
+
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1584697964403-ea5e83ff9cb5?auto=format&fit=crop&w=800&q=80">
+      <img src="https://images.unsplash.com/photo-1477201389074-1863f668fac5?auto=format&fit=crop&w=800&q=80">
+      <img src="https://images.unsplash.com/photo-1454789476662-53eb23ba5907?auto=format&fit=crop&w=800&q=80">
+      <img src="https://images.unsplash.com/photo-1549880187-a8b3f5c8d2d3?auto=format&fit=crop&w=800&q=80">
+      <img src="https://images.unsplash.com/photo-1593642632823-8f785ba67e45?auto=format&fit=crop&w=800&q=80">
+      <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=800&q=80">
+      <img src="https://images.unsplash.com/photo-1606925797300-92d3cb7e31d2?auto=format&fit=crop&w=800&q=80">
+      <img src="https://images.unsplash.com/photo-1526726538690-5cbf956ae2fd?auto=format&fit=crop&w=800&q=80">
+      <img src="https://images.unsplash.com/photo-1573496784185-495422bfc365?auto=format&fit=crop&w=800&q=80">
+      <img src="https://images.unsplash.com/photo-1532298229144-0ec0c57515c7?auto=format&fit=crop&w=800&q=80">
+      <img src="https://images.unsplash.com/photo-1571091718767-18b66be0c8bc?auto=format&fit=crop&w=800&q=80">
+      <img src="https://images.unsplash.com/photo-1627741655686-08f138a6c4ae?auto=format&fit=crop&w=800&q=80">
+    </div>
+  </div>
+</body>
+</html>
